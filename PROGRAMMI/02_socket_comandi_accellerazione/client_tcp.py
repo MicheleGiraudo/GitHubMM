@@ -38,9 +38,9 @@ def rilasciato(tasto):
         invia("EXIT")
         return False
     c = getattr(tasto, "char", None)
-    if tasto = keyboard.Key.up:
+    if tasto == keyboard.Key.up:
         invia(COMANDI[tasto])
-    if tasto = keyboard.Key.down:
+    if tasto == keyboard.Key.down:
         invia(COMANDI[tasto])
     if c is not None:
         c = c.lower()

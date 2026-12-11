@@ -13,12 +13,13 @@ def command_alphabot(a, c):
         a.right()
     elif c == "A":
         a.left()
-    elif c = "ACCELERA":
+    elif c == "ACCELERA":
         a.increase_speed()
-        print("Velocità aumentata")
-    elif c = "RALLENTA":
-        a.decrease_speed()
-        print("Velocità diminuita")
+        print(f"Velocità: {a.speed}")
+    elif c == "RALLENTA":
+        if a.speed > 30:  # 30 è indicativo, provalo sul robot
+            a.decrease_speed()
+        print(f"Velocità: {a.speed}")
     elif c == "STOP":
         a.stop()
 
