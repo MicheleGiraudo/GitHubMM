@@ -14,20 +14,20 @@ def command_alphabot(a, c):
             print(f"Ostacolo rilevato davanti")
         else:
             a.forward()
-    elif c == "S": 
+    elif c == "A": 
         if a.left_obstacle(): # se rileva ostacoli a sinistra si ferma
             a.stop()
             print(f"Ostacolo rilevato a sinistra")
         else:
-            a.backward()
+            a.left()
     elif c == "D": # se rileva ostacoli a destra si ferma
         if a.right_obstacle():
             a.stop()
             print(f"Ostacolo rilevato a destra")
         else:
             a.right()
-    elif c == "A":
-        a.left()
+    elif c == "S":
+        a.backward()
     elif c == "ACCELERA":
         a.increase_speed()
         print(f"Velocità: {a.speed}")
